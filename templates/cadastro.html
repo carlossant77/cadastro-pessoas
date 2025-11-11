@@ -7,18 +7,15 @@
     <link rel="stylesheet" href="/static/styles/estiloCadastro.css">
 </head>
 <body>
-    <div class="conteudoGeral">
-        <nav>
-            <div class="seta-container">
+    <section class="conteudoGeral">
+        <div class="telas">
+            <div class="telaCadastro"><div class="seta-container">
                 <a href="/"><div class="seta">&larr;</div></a>
                 {% if erro %}
                     <p style="color: red;">{{ erro }}</p>
                 {% endif %}
                 <div class="margem"></div>
             </div>
-        </nav>
-        <div class="telas">
-            <div class="telaCadastro">
                 <h1>Cadastre-Se</h1>
                 <form action="/cadastrar" method="POST" enctype="multipart/form-data">
                     <img src="/static/assets/‎imgCadastro.png" alt="" class="imagemCadastro">
@@ -40,6 +37,6 @@
             <div class="telaImagem">
             </div>
         </div>
-    </div>
+    </section>
 </body>
 </html>
